@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Клуб будущего</title>
+</head>
+<body>
+    <h1>Список мероприятий клуба будущего</h1>
+    <p>Выберете и запишитесь на интересное для вас мероприятие:</p>
+    <table border="1">
+        <tr>
+            <th>№</th>
+            <th>Мероприятие</th>
+            <th>Направление</th>
+            <th>Свободные места</th>
+        </tr>
+        {% for event in events %}
+        <tr>
+            <td>{{ event["id"] }}</td>
+            <td>{{ event["title"] }}</td>
+            <td>{{ event["direction"] }}</td>
+            <td>{{ event["seats"] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
